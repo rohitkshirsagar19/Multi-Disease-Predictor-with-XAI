@@ -1,0 +1,62 @@
+xai
+.vscode
+.ipynb_checkpoints
+/node_modules
+/models
+models
+chest_xray
+/chest_xray
+
+
+# Ignore Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Ignore builds and distributions
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Ignore test and coverage files
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+.pytest_cache/
+
+# Ignore editor/project files (VSCode)
+.vscode/
+*.code-workspace
+.history/
+
+# Ignore node_modules for Node.js projects
+node_modules/
+
+# Ignore credentials
+**/credentials.json
+**/client_secrets.json
+
+# Ignore logs
+*.log
+
+# Ignore notebooks checkpoints
+.ipynb_checkpoints
+
+# Ignore database and local settings
+db.sqlite3
+local_settings.py

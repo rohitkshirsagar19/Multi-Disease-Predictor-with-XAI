@@ -1,0 +1,10 @@
+torch==2.3.0 
+torchvision==0.18.0 
+pillow 
+numpy 
+matplotlib 
+captum 
+fastapi 
+uvicorn 
+python-multipart
+fastapi[standard]
