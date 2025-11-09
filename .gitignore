@@ -6,6 +6,8 @@ xai
 models
 chest_xray
 /chest_xray
+/mlruns
+/mlartifacts
 
 
 # Ignore Python bytecode and caches
