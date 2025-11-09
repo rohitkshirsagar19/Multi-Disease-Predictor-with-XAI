@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+pyyaml
+mlflow
+joblib
+argparse
+fastapi
+uvicorn
+pydantic
+pytest
+pytest-cov 
+shap 
+streamlit
+shap
