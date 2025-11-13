@@ -15,3 +15,12 @@ pytest-cov
 shap 
 streamlit
 shap
+
+## ocr module
+pypdf 
+pytesseract 
+pdf2image
+google-generativeai 
+python-dotenv
+
+
